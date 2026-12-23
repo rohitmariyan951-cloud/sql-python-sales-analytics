@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retail Sales Analytics Dashboard — Rohit Marian</title>
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f8fafc; color:#0f172a; padding:2rem 1rem; }
+    .wrap { max-width:960px; margin:0 auto; }
+    h1 { margin:0 0 0.3rem; font-size:1.7rem; letter-spacing:-0.02em; }
+    .sub { margin:0 0 1.5rem; color:#64748b; font-size:0.9rem; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:0.85rem; margin-bottom:1.25rem; }
+    .kpi { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:1rem; }
+    .kpi small { color:#64748b; text-transform:uppercase; letter-spacing:0.06em; font-size:0.7rem; }
+    .kpi strong { display:block; font-size:1.2rem; margin-top:0.25rem; }
+    .card { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:1.2rem; margin-bottom:1rem; }
+    .card h2 { margin:0 0 0.9rem; font-size:1rem; }
+    .bar-row { display:grid; grid-template-columns:135px 1fr 125px; gap:0.7rem; align-items:center; margin-bottom:0.55rem; font-size:0.85rem; }
+    .bar-track { height:10px; background:#e2e8f0; border-radius:999px; overflow:hidden; }
+    .bar-fill { height:100%; border-radius:999px; }
+    .bar-val { text-align:right; font-variant-numeric:tabular-nums; color:#334155; }
+    .foot { color:#64748b; font-size:0.78rem; margin-top:1rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Retail Sales Analytics Dashboard</h1>
+    <p class="sub">Synthetic demo dataset (500 orders) · SQLite + Python · Built by Rohit Marian</p>
+    <div class="kpis">
+      <div class="kpi"><small>Total Orders</small><strong>500</strong></div>
+      <div class="kpi"><small>Completed</small><strong>414</strong></div>
+      <div class="kpi"><small>Net Revenue</small><strong>INR 2,191,005.37</strong></div>
+      <div class="kpi"><small>Avg Order Value</small><strong>INR 5,292.28</strong></div>
+      <div class="kpi"><small>Return Rate</small><strong>7.8%</strong></div>
+    </div>
+    <section class="card"><h2>Revenue by Category</h2>
+            <div class="bar-row">
+              <span class="bar-label">Electronics</span>
+              <div class="bar-track"><div class="bar-fill" style="width:100.0%;background:#2f7fd4;"></div></div>
+              <span class="bar-val">INR 1,075,337.81</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Home &amp; Kitchen</span>
+              <div class="bar-track"><div class="bar-fill" style="width:51.5%;background:#2f7fd4;"></div></div>
+              <span class="bar-val">INR 553,280.48</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Apparel</span>
+              <div class="bar-track"><div class="bar-fill" style="width:24.0%;background:#2f7fd4;"></div></div>
+              <span class="bar-val">INR 257,950.79</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Accessories</span>
+              <div class="bar-track"><div class="bar-fill" style="width:16.6%;background:#2f7fd4;"></div></div>
+              <span class="bar-val">INR 178,153.05</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Books</span>
+              <div class="bar-track"><div class="bar-fill" style="width:11.7%;background:#2f7fd4;"></div></div>
+              <span class="bar-val">INR 126,283.24</span>
+            </div></section>
+    <section class="card"><h2>Revenue by City</h2>
+            <div class="bar-row">
+              <span class="bar-label">Pune</span>
+              <div class="bar-track"><div class="bar-fill" style="width:100.0%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 401,877.50</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Hyderabad</span>
+              <div class="bar-track"><div class="bar-fill" style="width:99.1%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 398,363.00</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Chennai</span>
+              <div class="bar-track"><div class="bar-fill" style="width:94.5%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 379,845.71</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Coimbatore</span>
+              <div class="bar-track"><div class="bar-fill" style="width:90.9%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 365,499.07</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Bengaluru</span>
+              <div class="bar-track"><div class="bar-fill" style="width:85.0%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 341,684.49</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">Kochi</span>
+              <div class="bar-track"><div class="bar-fill" style="width:75.6%;background:#0f9f7a;"></div></div>
+              <span class="bar-val">INR 303,735.60</span>
+            </div></section>
+    <section class="card"><h2>Monthly Revenue Trend (2026)</h2>
+            <div class="bar-row">
+              <span class="bar-label">2026-01</span>
+              <div class="bar-track"><div class="bar-fill" style="width:26.1%;background:#475569;"></div></div>
+              <span class="bar-val">INR 97,203.83</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-02</span>
+              <div class="bar-track"><div class="bar-fill" style="width:63.8%;background:#475569;"></div></div>
+              <span class="bar-val">INR 237,364.28</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-03</span>
+              <div class="bar-track"><div class="bar-fill" style="width:50.7%;background:#475569;"></div></div>
+              <span class="bar-val">INR 188,723.91</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-04</span>
+              <div class="bar-track"><div class="bar-fill" style="width:39.8%;background:#475569;"></div></div>
+              <span class="bar-val">INR 147,995.62</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-05</span>
+              <div class="bar-track"><div class="bar-fill" style="width:100.0%;background:#475569;"></div></div>
+              <span class="bar-val">INR 372,177.46</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-06</span>
+              <div class="bar-track"><div class="bar-fill" style="width:60.9%;background:#475569;"></div></div>
+              <span class="bar-val">INR 226,548.55</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-07</span>
+              <div class="bar-track"><div class="bar-fill" style="width:68.5%;background:#475569;"></div></div>
+              <span class="bar-val">INR 254,851.01</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-08</span>
+              <div class="bar-track"><div class="bar-fill" style="width:40.4%;background:#475569;"></div></div>
+              <span class="bar-val">INR 150,368.50</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-09</span>
+              <div class="bar-track"><div class="bar-fill" style="width:39.6%;background:#475569;"></div></div>
+              <span class="bar-val">INR 147,442.81</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-10</span>
+              <div class="bar-track"><div class="bar-fill" style="width:63.7%;background:#475569;"></div></div>
+              <span class="bar-val">INR 236,906.53</span>
+            </div>
+            <div class="bar-row">
+              <span class="bar-label">2026-11</span>
+              <div class="bar-track"><div class="bar-fill" style="width:35.3%;background:#475569;"></div></div>
+              <span class="bar-val">INR 131,422.87</span>
+            </div></section>
+    <p class="foot">Zero external dependencies · Regenerate anytime with <code>python3 analyze.py</code>.</p>
+  </div>
+</body>
+</html>
